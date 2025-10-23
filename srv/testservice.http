@@ -1,0 +1,28 @@
+GET http://localhost:4004/sap/opu/odata/sap/API_NETFLIX/netflix?$top=2
+
+
+###
+GET http://localhost:4004/sap/opu/odata/sap/API_NETFLIX/netflix?$filter=country eq 'India'
+
+//GET Call --- URL + Appended with service endpoint + entityset name
+
+
+###
+POST http://localhost:4004/sap/opu/odata/sap/API_NETFLIX/netflix
+Content-Type: application/json
+
+//POST Call --- URL + Appended with service endpoint + entityset name
+//Content-Type: application/json / text /csv etc..
+{
+     "show_id": "s1029",
+      "title": "The Last Pastry",
+      "type": "Movie",
+      "director": "Asha Mehra",
+      "cast1": "Ravi Kumar; Priya Sen",
+      "country": "India",
+      "release_Year": 2021,
+      "rating": "PG",
+      "duration": "95 min",
+      "genres": "Comedies",
+      "description": "A baker fights to save her family shop from a corporate chain."
+}

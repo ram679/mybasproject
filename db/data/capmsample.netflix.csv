@@ -1,0 +1,11 @@
+show_id,title,type,director,cast1,country,date_added,release_year,rating,duration,genres,description
+s1001,The Last Pastry,Movie,Asha Mehra,"Ravi Kumar; Priya Sen",India,"July 7, 2021",2021,PG,95 min,Comedies,"A baker fights to save her family shop from a corporate chain."
+s1002,Midnight Blue,TV Show,Marcus Ellison,"Ava Thompson; Derek Holt",United States,"March 12, 2019",2019,TV-MA,3 Seasons,Crime,"A detective navigates the city's underworld while confronting his past."
+s1003,Ocean of Stars,Movie,Hiro Tanaka,"Yuki Sato; Minho Park",Japan,"November 2, 2020",2020,PG-13,112 min,Romance,"Two strangers meet on a ferry and discover a shared secret that changes their lives."
+s1004,Quantum Classroom,TV Show,Elena Ruiz,"Samir Patel; Chloe Wang",United Kingdom,"September 1, 2022",2022,TV-14,1 Season,Documentary,"A group of students and their teacher explore cutting-edge physics projects."
+s1005,Neon Circuit,Movie,Diego Alvarez,"Lena Moretti; Omar Rahman",Spain,"May 15, 2018",2018,R,124 min,Sci-Fi,"In a near-future city, a hacker uncovers a corporate conspiracy encoded in a popular game."
+s1006,Harvest Moon,Movie,Grace O'Neal,"Tom Becker; Nia Long",Canada,"October 20, 2017",2017,PG,101 min,Drama,"A farming community faces change as a young agronomist introduces new methods."
+s1007,The Last Gate,TV Show,Jonas Meyer,"Mikael Anders; Ingrid Foss",Sweden,"January 9, 2020",2020,TV-MA,2 Seasons,Fantasy,"Siblings discover a hidden portal that connects alternate versions of their town."
+s1008,Streetlight Serenade,Movie,Chiara Romano,"Marco Esposito; Daniela Cruz",Italy,"June 30, 2016",2016,PG-13,108 min,Musical,"A nighttime busker becomes the unlikely star of an underground music scene."
+s1009,Parallel Lines,TV Show,Amir Haddad,"Leila Ben; Karim Aziz",France,"February 14, 2023",2023,TV-14,4 Seasons,Sci-Fi,"A subway map reveals routes to parallel realities; commuters start to vanish."
+s1010,Small Wonders,Movie,Sophia Patel,"Rohan Iyer; Meera Joshi",India,"August 5, 2024",2024,PG,88 min,Family,"A child's curiosity brings a neighborhood together to restore an old playground."
